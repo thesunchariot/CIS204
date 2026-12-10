@@ -1,1 +1,14 @@
+// Zia Anderson
+// Final Project - Questions
 
+1. Why does it make sense to start writing your program this way? Why do C programs
+separate declarations (in .h files) from implementations (in .c files)? What benefits
+or organization advantages did you notice?
+
+- Beginning a program by separating the declarations into .h files and the implementations into .c files makes the code easier to organize and manage. It makes it easier to reuse functions in multiple parts of a program without having to rewrite the code. It also makes debugging and updating the program easier because changes can be made to one file without affecting the entire project.
+
+
+2. Compare the AI’s helpers.h with the struct and the function list in your README.md.
+What did the AI change, add or leave out? Which version did you keep and why? 
+
+- It didn't change much at all but did suggest that I change DisplayMenu(); to DisplayMenu(void); to improve clarification that there are not parameters. I did end up taking that suggestion.
