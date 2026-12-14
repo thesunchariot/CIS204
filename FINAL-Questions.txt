@@ -1,16 +1,16 @@
 // Zia Anderson
-// Final Project - Questions Pt. 2
+// Final Project - Questions Pt. 3
 
-1. Explain what your function does, one line or one block at a time.
-- Block 1: First the declarations of all the necessary variables.
-- Block 2: Checks if the playlist is empty by seeing if the variable songCount is equal to 0. If so, it will output a message saying that the playlist is empty.
-- Block 3: Start of the outer and initial inner loops. Compares the Spotify IDs (using strcmp) by using the displacement between the two first loops and initializes found to true if they are the same.
-- Block 4: If found is initialized to true, another loop will start that compares the Spotify IDs by using the displacement between the outer loop, and a second inner loop. If they are found the same, alreadyPrinted will initialize to true - this is to make sure that songs when repeated more than two times, will not accidentally appear in the duplicated songs more than once. 
-- Block 5: If alreadyPrinted remains false, the program will output the duplicate songs and locations of them using another instance of the second inner loop comparing the Spotify ID of the outer loop. It also increments the duplicates variable.
-- Block 6: Outputs the total amount of duplicated songs using the incremented duplicates variable.
+1. Did your code compile without any errors or warnings the first time you compiled it? 
 
-2. Explain how your menu loop decides when to stop and how your switch statement chooses which function to call.
-- The menu loop uses a do-while loop to keep displaying the menu until the user chooses option 5. Each time the loop runs, the program displays the menu and asks the user to enter a choice. The condition while (choice != 5) checks whether the user selected 5. If they did, the loop stops and the program moves on to saving the playlist and freeing the allocated memory. The switch statement knows to call by using the menuOption variable.
+- I was very surprised but yes, I did change the logic of how I did the function half way through and was worried it was still flawed but it seemed to have worked out. I also checked for spelling errors before I compiled which I think payed off because typically those take up a lot of my compiler errors. 
 
-3. Compare the code that you wrote yourself with the functions that the AI wrote in Step 14. Which code do you understand better, and why?
-- I definitely understand the code that I wrote myself better as I had to take time to figure out the logic of what to write. I also included comments and noticed there are no comments in the AI-written code. 
+
+2. If not, please copy and paste the errors and warnings here.
+
+- N/A.
+
+
+3. What are main.o and helpers.o? Why can you not run main.o by itself? What job does the second gcc command do?
+
+- When you type the first command given (gcc -Wall -Wextra -c main.c helpers.c) you create two objects that exist together that means that cannot run without one another. The gcc command compiles.
