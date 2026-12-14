@@ -1,16 +1,11 @@
 // Zia Anderson
-// Final Project - Questions Pt. 3
+// Final Project - Questions Pt. 4
 
-1. Did your code compile without any errors or warnings the first time you compiled it? 
+1. Which of your six test cases failed the first time, if any? Explain the logical error that caused one failure and explain the solution.
 
-- I was very surprised but yes, I did change the logic of how I did the function half way through and was worried it was still flawed but it seemed to have worked out. I also checked for spelling errors before I compiled which I think payed off because typically those take up a lot of my compiler errors. 
-
-
-2. If not, please copy and paste the errors and warnings here.
-
-- N/A.
+- Three of my test cases failed: the boundary value test, empty list search, and array growth test. The two empty playlist tests failed because my program was not properly handling an empty playlist. It needed to check whether the song count was zero before trying to display or search through the playlist. The solution was to add an empty-list check so the program could display an appropriate message instead of continuing with the operation. The array growth test also failed, which indicated that I needed to review how my program handled increasing the array capacity with realloc().
 
 
-3. What are main.o and helpers.o? Why can you not run main.o by itself? What job does the second gcc command do?
+2. What number did echo $? print? Which program receives that number, and why is that number useful?
 
-- When you type the first command given (gcc -Wall -Wextra -c main.c helpers.c) you create two objects that exist together that means that cannot run without one another. The gcc command compiles.
+-The echo $? command prints the exit status of the most recently executed program. The shell receives this number. A value of 0 means the program completed successfully, while a nonzero value usually indicates an error. This is useful because it lets the shell or a script determine whether a program ran successfully.
