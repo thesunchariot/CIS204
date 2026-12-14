@@ -1,11 +1,11 @@
 // Zia Anderson
-// Final Project - Questions Pt. 4
+// Final Project - Questions Pt. 5
 
-1. Which of your six test cases failed the first time, if any? Explain the logical error that caused one failure and explain the solution.
+1. How should professionals balance efficiency gained through AI with the responsibility to maintain deep technical competence? Based on your experience, where should the line be drawn between delegating tasks to AI and preserving human expertise?
 
-- Three of my test cases failed: the boundary value test, empty list search, and array growth test. The two empty playlist tests failed because my program was not properly handling an empty playlist. It needed to check whether the song count was zero before trying to display or search through the playlist. The solution was to add an empty-list check so the program could display an appropriate message instead of continuing with the operation. The array growth test also failed, which indicated that I needed to review how my program handled increasing the array capacity with realloc().
+- I think professionals should use AI as a tool to improve efficiency, but they should not rely on it so much that they lose their own technical skills. AI can be helpful for explaining difficult concepts, finding errors, and speeding up repetitive tasks. However, professionals still need to understand the work they are doing and be able to recognize when AI provides incorrect information. In my experience learning programming, AI is useful for explaining code and helping me understand errors, but I still need to write, test, and troubleshoot my own programs.
 
 
-2. What number did echo $? print? Which program receives that number, and why is that number useful?
+2. How did your ability (or inability) to interpret the AI’s generated code influence your confidence in the final system? Based on your experience, why is it essential for developers to understand not just what AI generates, but how and why it works?
 
--The echo $? command prints the exit status of the most recently executed program. The shell receives this number. A value of 0 means the program completed successfully, while a nonzero value usually indicates an error. This is useful because it lets the shell or a script determine whether a program ran successfully.
+- I couldn't fully finish my program or completely understand what was wrong with it in the end. This made me less confident in the final system. It showed me that developers need to understand how and why code works so they can troubleshoot errors, make corrections, and avoid relying too heavily on AI.
